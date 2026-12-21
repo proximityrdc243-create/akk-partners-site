@@ -126,6 +126,7 @@ header{box-shadow:0 2px 14px rgba(0,0,0,.25)}
 #lb[hidden]{display:none}#lb img{max-width:min(96vw,900px);max-height:92vh;border-radius:8px;animation:zin .35s}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.hero h1,.hero p,.hero .btns,.hero .sig,.hero::after{animation:none}}
 .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.26;pointer-events:none}
+.xgrid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));margin-top:2rem}.xm{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1.4rem;border:1px solid rgba(201,162,74,.6);border-radius:12px}.xm h3{margin:0}
 </style>
 </head>
 <body>
@@ -170,6 +171,7 @@ header{box-shadow:0 2px 14px rgba(0,0,0,.25)}
 <section id="formations"><div class="wrap">
 <h2>Catalogue des formations</h2>
 <div id="mods" class="pgrid"></div>
+<div class="xgrid"><div class="xm"><h3>Lutte contre la corruption</h3><a class="btn g" href="https://wa.me/243997301401?text=Bonjour%20AKK%20%26%20Partners%2C%20je%20souhaite%20commander%20le%20module%20%C2%AB%20Lutte%20contre%20la%20corruption%20%C2%BB." target="_blank" rel="noopener">Commander le module</a></div><div class="xm"><h3>Lutte contre la fraude</h3><a class="btn g" href="https://wa.me/243997301401?text=Bonjour%20AKK%20%26%20Partners%2C%20je%20souhaite%20commander%20le%20module%20%C2%AB%20Lutte%20contre%20la%20fraude%20%C2%BB." target="_blank" rel="noopener">Commander le module</a></div><div class="xm"><h3>Sensibilisation à la sécurité de l’information</h3><a class="btn g" href="https://wa.me/243997301401?text=Bonjour%20AKK%20%26%20Partners%2C%20je%20souhaite%20commander%20le%20module%20%C2%AB%20Sensibilisation%20%C3%A0%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20%C2%BB." target="_blank" rel="noopener">Commander le module</a></div></div>
 <p style="margin-top:1.8rem">Chaque module dure 2 jours, pour 20 à 25 personnes maximum par groupe. Le contenu peut être personnalisé selon votre structure, vos défis et votre secteur.</p>
 <p style="margin-top:1.5rem"><b>Modules spécifiques sur la vente :</b> contenu et structure adaptés à votre historique, vos projets et votre industrie. Prévoyez 10 jours maximum pour préparer le kit complet (contenu, accessoires d’animation, facilitateurs).</p>
 <p class="meta"><span><b>Logistique à la charge du client :</b> salle, pause-café, boissons non alcoolisées, repas, et si applicable logement et titres de voyage.</span></p>
@@ -238,7 +240,6 @@ var M=[
 ["VII","La gestion de la performance","Module I requis","Tous",["Maîtriser les contours de l’évaluation","Conduire un entretien d’évaluation ou une revue de performance efficace"]],
 ["VIII","Le coaching","Aucun","Superviseurs et managers",["Comprendre le rôle et l’importance du coaching","Identifier les compétences d’un coaching réussi","Décrire le modèle de coaching et définir des objectifs SMART","Donner différents types de feedback"]]];
 document.documentElement.classList.add('js');
-M.push(["X","Autres modules",null,null,["Code de conduite (selon la politique du client)","Lutte contre la corruption","Lutte contre la fraude","Sensibilisation à la sécurité de l’information"],"une demi-journée par thème","Aucun"]);
 M.push(["IX","Go To Market",null,"Dirigeants, managers et responsables commerciaux, chefs de service, entrepreneurs et porteurs de projets",["Comprendre les enjeux du Go To Market","Analyser son marché et ses clients","Définir une stratégie commerciale efficace","Booster ses ventes et fidéliser sa clientèle"],null,null]);
 M.push(M.splice(M.findIndex(function(m){return m[1]==="Autres modules"}),1)[0]);
 var h="";
